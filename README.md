@@ -42,3 +42,7 @@ O usuário deve inserir:
 - A quantidade de mouses disponíveis no estoque
 - A quantidade de monitores disponíveis no estoque
 Ao final da execução o programa irá alertar se o estoque dos produtos está abaixo do limite imposto (5 unidades).
+
+## 🎓 Contexto acadêmico
+
+Projeto acadêmico desenvolvido como parte de atividades de formação em Desenvolvimento de Sistemas, com o objetivo de aplicar conhecimentos de programação, operações matemáticas e entrada e processamento de dados.
